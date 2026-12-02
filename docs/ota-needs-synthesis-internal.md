@@ -23,7 +23,7 @@
 **Primary OTA interview count:** **5 sessions**, **4 unique interviewees** (Melissa ×2).  
 **Planning / incomplete artifacts (not counted as interviews):** Ex-Dealers interview plan; Silk OTA interview planning; partial Dealer User Stories.
 
-**Listed but not in this Internal research set (gaps):** Sean Dane, Alexander Heinlein, Ethan Quam (not booked); CORS end-customer (contact TBD); Eliot Sinclair visit (Darren Hocken / Rory Turner, Oct 22 — listed on sheet; notes not in Internal Research — likely External).
+**Listed but not in this Internal research set (gaps):** Sean Dane, Alexander Heinlein, Ethan Quam (not booked); CORS end-customer (sheet now names Pascal Stickel — still not booked). Eliot Sinclair visit (Darren Hocken / Rory Turner, Oct 22) and later external sessions live in [External synthesis](/cursor/stores/self/docs/ota-needs-synthesis-external.md), not this folder.
 
 ---
 
@@ -144,9 +144,9 @@ Grounded implications only — not a PRD:
 2. For **total stations**, can/should OTA ever leave the service-center constraint, or remain bench-only given brick risk?  
 3. What is the **minimum safe-state signal** per device family (powered, docked, not logging, not in survey, CORS neighbor coverage)?  
 4. How do **mixed fleets** (legacy TIM-only + IoT-ready Silk/Alloy 2) appear as one console without false “updateable” promises?  
-5. **CORS end-customer** voice still missing — Sudam is internal PM; sheet flags customer contact TBD.  
+5. **CORS end-customer** voice still missing — Sudam is internal PM; sheet names Pascal Stickel but still not booked.  
 6. Ex-dealer enablement voices (Sean Dane, Heinlein, Quam) still **not booked** — may shift Africa/Sitech nuances.  
-7. Eliot Sinclair **external** visit notes — needed to validate equipment-manager JTBD without Melissa-as-proxy.  
+7. Eliot Sinclair and later external sessions are synthesized in [External synthesis](/cursor/stores/self/docs/ota-needs-synthesis-external.md) (equipment-manager JTBD no longer Internal-only proxy).  
 8. Exact relationship between **Sentinel** asset-tracking product and **OTA device manager** (prototype reuse vs separate) — implied in Sudam/Kristi sessions, not settled in needs language.
 
 ---
@@ -182,10 +182,10 @@ Parent shared drive (context only): `1j-b-KDBjL7DMFeOUaMPEimv6qaTfiH1p`.
 - Kristi/Sentinel informs **console UX/admin** only; FW needs above stand without it.
 
 **Gaps**  
-- No completed **end-customer** OTA interview in Internal Research (CORS customer; Eliot Sinclair notes not in this folder).  
+- No completed **end-customer** OTA interview **inside** Internal Research (those now sit in External Research: Eliot Sinclair, Solli & Hoff, NV5/Duncan Parnell). CORS Alloy customer still unbooked.  
 - Three ex-dealer internals still unbooked.  
 - Thin direct evidence on **agriculture / machine-control** OTA (Sitech/CAT service agreement mentioned; not deep FW workflow).  
 - Dealer User Stories doc is a **stub** (one Hamish story).  
 - Security/compliance consent beyond operational caution is under-specified in this research set.
 
-**Synthesis boundary:** Needs above are discovery findings. They should not be read as prioritized backlog items until External Research and remaining interviews are folded in.
+**Synthesis boundary:** Needs above are discovery findings. Fold with [External synthesis](/cursor/stores/self/docs/ota-needs-synthesis-external.md) before treating any need as prioritized backlog.
